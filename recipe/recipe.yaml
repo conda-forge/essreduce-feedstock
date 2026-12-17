@@ -1,6 +1,6 @@
 context:
   name: essreduce
-  version: "26.12.0"
+  version: "26.12.1"
   python_min: "3.12"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/essreduce-${{ version }}.tar.gz
-  sha256: 23b9af71dec90d87a4d017a76da5f70b8dfe66f9fe903389d57130689cf06744
+  sha256: 51febeb0891d210fe2eced3846f6337003849c572a7a0ffee3aabccb645033d4
 
 build:
   number: 0
