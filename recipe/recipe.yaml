@@ -1,6 +1,6 @@
 context:
   name: essreduce
-  version: "26.12.1"
+  version: "26.12.2"
   python_min: "3.12"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/essreduce-${{ version }}.tar.gz
-  sha256: 51febeb0891d210fe2eced3846f6337003849c572a7a0ffee3aabccb645033d4
+  sha256: 17db620fe7981f1ec31f3fda08c7f006750cbceb2d340b087c96f241f62ec810
 
 build:
   number: 0
@@ -30,7 +30,7 @@ requirements:
     - dask-core >=2022.1.0
     - python-graphviz >=0.20
     - lazy-loader >=0.4
-    - sciline >=25.11.0
+    - sciline >=26.11.0
     - scipp >=26.3.1
     - scippneutron >=26.6.0
     - scippnexus >=26.1.0
